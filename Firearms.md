@@ -2,7 +2,7 @@ Here are all the properties of the guns
 
 every gun has recoil (as of v0.2.0) which are noted in degrees,
 
-that's how much your camera get rotated into the air per shot.
+that's how much your camera gets rotated into the air per shot.
 
 Machine Gun
 -
