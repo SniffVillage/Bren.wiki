@@ -14,7 +14,9 @@ such as:
 If you want to craft any firearm, you'll need to trade with him,
 
 until you get the _**AutoLoader Contraption**_
--
+
+***
+
 
 So where do you find him you may ask.
 
