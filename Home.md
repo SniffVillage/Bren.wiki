@@ -4,3 +4,4 @@
 
 # Features
 * [Firearms](https://github.com/SniffVillage/Bren/wiki/Firearms)
+* [Gunsmith](https://github.com/SniffVillage/Bren/wiki/Gunsmith)
