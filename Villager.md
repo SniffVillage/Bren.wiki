@@ -1,0 +1,23 @@
+This mod adds a new type of villager profession:
+
+_**The Gunsmith**_
+
+He trades all kinds of items,
+
+such as:
+1. Magazines
+2. Bullets
+3. Shells
+4. Enchantments related to guns
+5. And more!
+
+If you want to craft any firearm, you'll need to trade with him,
+
+until you get the _**AutoLoader Contraption**_
+-
+
+So where do you find him you may ask.
+
+Well young one he can be located in a gunshop.
+
+Or you can just place a _**Workbench**_ next to him....
