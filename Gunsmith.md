@@ -8,6 +8,7 @@ such as:
 1. Magazines
 2. Bullets
 3. Shells
+4. An exclusive _**Clothed Magazine**_!
 4. Enchantments related to guns
 5. And more!
 
