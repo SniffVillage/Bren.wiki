@@ -1,4 +1,6 @@
 # Welcome to the Bren wiki!
 
+![](https://cdn.modrinth.com/data/cached_images/2e20563ba220f1522c61f0b86795402b3e7db5eb.png)
+
 # Features
-* nothing
+* 
