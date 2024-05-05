@@ -20,6 +20,18 @@ until you get the _**AutoLoader Contraption**_
 
 So where do you find him you may ask.
 
-Well young one he can be located in a gunshop.
+Well young one, he can be located in a gunshop.
 
 Or you can just place a _**Workbench**_ next to him....
+
+# Gunshop
+the gunshop is a structure located in villages.
+
+It contains some loot related to guns and stuff
+* Gunpowder
+* Bullets
+* Shells
+* Copper!?
+* etc..
+
+And yeah that's about it!
