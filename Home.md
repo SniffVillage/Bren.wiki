@@ -7,3 +7,4 @@
 * [Gunsmith](https://github.com/SniffVillage/Bren/wiki/Gunsmith)
 * [Enchantments](https://github.com/SniffVillage/Bren/wiki/Enchantments)
 * [Miscellaneous](https://github.com/SniffVillage/Bren/wiki/Misc)
+* [Advancements](https://github.com/SniffVillage/Bren/wiki/Advancements)
