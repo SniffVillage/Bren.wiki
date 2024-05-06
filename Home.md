@@ -5,3 +5,5 @@
 # Features
 * [Firearms](https://github.com/SniffVillage/Bren/wiki/Firearms)
 * [Gunsmith](https://github.com/SniffVillage/Bren/wiki/Gunsmith)
+* [Enchantments](https://github.com/SniffVillage/Bren/wiki/Enchantments)
+* [Miscellaneous](https://github.com/SniffVillage/Bren/wiki/Misc)
