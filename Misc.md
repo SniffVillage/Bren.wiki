@@ -8,6 +8,14 @@ The Short Magazine is only for the rifle.
 
 To fill them just hold one in your hand and press the reload key (R)
 
+# Clothed Magazine
+The Clothed Magazine is a dyeable magazine.
+
+Only obtainable by trading with a [Gunsmith](https://github.com/SniffVillage/Bren/wiki/Gunsmith)
+
+for versions below 0.2.0 its craftable by putting a normal Magazine in a crafting table with a piece of Leather
+
+
 # Bullets
 Bullets are essential for guns (Duh).
 
