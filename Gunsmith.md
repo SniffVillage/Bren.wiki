@@ -8,8 +8,8 @@ such as:
 1. [Magazines](https://github.com/SniffVillage/Bren/wiki/Misc#magazines)
 2. [Bullets](https://github.com/SniffVillage/Bren/wiki/Misc#bullets)
 3. [Shells](https://github.com/SniffVillage/Bren/wiki/Misc#bullets)
-4. An exclusive [Clothed Magazine](https://github.com/SniffVillage/Bren/wiki/Misc#clothed-magazine)!
-4. Enchantments related to guns
+4. [An exclusive Clothed Magazine!](https://github.com/SniffVillage/Bren/wiki/Misc#clothed-magazine)
+4. [Enchantments related to the mod](https://github.com/SniffVillage/Bren/wiki/Enchantments)
 5. And more!
 
 If you want to craft any firearm, you'll need to trade with him,
