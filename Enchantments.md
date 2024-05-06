@@ -85,11 +85,13 @@ But here it is,
 
 First we get the base recoil of the gun ``Noted as R``
 
-Then we get the level of the enchantment.
+Then we get the ``recoil multiplier`` config value.
 
-Lastly we get the ``recoil multiplier`` config value.
+Lastly we get the level of the enchantment.
 
-Here is the rest of the formula
+Then we do some math stuff.
+
+Here is the rest of the formula:
 
 ``` sudo
 R = base recoil of the gun
