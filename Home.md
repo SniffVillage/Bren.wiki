@@ -1,5 +1,5 @@
 # Welcome to the Bren wiki!
-> Mod version: v0.2.0
+> _Mod version: v0.2.0_
 
 ![](https://cdn.modrinth.com/data/cached_images/2e20563ba220f1522c61f0b86795402b3e7db5eb.png)
 
