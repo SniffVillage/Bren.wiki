@@ -73,7 +73,7 @@ then we us the value ``Max`` for the new max capacity of the item.
 
 Reduces the recoil each level.
 
-So no more neck breaking!
+So no more neck cracking!
 
 ***
 
