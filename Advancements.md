@@ -21,3 +21,7 @@ Obtain an Rifle
 # BAM!!!
 Obtain an Shotgun
 > _WOAH_
+
+# AHHHHH AH HA HA HA HA HA!!
+Shoot a Machine Gun for a couple of seconds
+> _get some! GET SOOOOME!_
