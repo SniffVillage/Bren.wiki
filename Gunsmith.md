@@ -14,7 +14,7 @@ such as:
 
 If you want to craft any firearm, you'll need to trade with him,
 
-until you get the _**AutoLoader Contraption**_
+until you get the [AutoLoader Contraption](https://github.com/SniffVillage/Bren/wiki/Misc#autoloader-contraption)
 
 ***
 
