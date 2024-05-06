@@ -5,9 +5,9 @@ _**The Gunsmith**_
 He trades all kinds of items,
 
 such as:
-1. Magazines
-2. Bullets
-3. Shells
+1. [Magazines](https://github.com/SniffVillage/Bren/wiki/Misc#magazines)
+2. [Bullets](https://github.com/SniffVillage/Bren/wiki/Misc#bullets)
+3. [Shells](https://github.com/SniffVillage/Bren/wiki/Misc#bullets)
 4. An exclusive [Clothed Magazine](https://github.com/SniffVillage/Bren/wiki/Misc#clothed-magazine)!
 4. Enchantments related to guns
 5. And more!
@@ -30,8 +30,8 @@ the gunshop is a structure located in villages.
 
 It contains some loot related to guns and stuff
 * Gunpowder
-* Bullets
-* Shells
+* [Bullets](https://github.com/SniffVillage/Bren/wiki/Misc#bullets)
+* [Shells](https://github.com/SniffVillage/Bren/wiki/Misc#bullets)
 * Copper!?
 * etc..
 
