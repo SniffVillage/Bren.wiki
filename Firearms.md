@@ -4,6 +4,8 @@ every gun has recoil (as of v0.2.0) which are noted in degrees,
 
 that's how much your camera gets rotated into the air per shot.
 
+To reload just press ``R``
+
 Machine Gun
 -
 * 4.5 range damage.
