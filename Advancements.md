@@ -22,6 +22,10 @@ Obtain an Rifle
 Obtain an Shotgun
 > _WOAH_
 
+# Little Jimmy
+Obtain an Revolver
+> _Thicc pistol_
+
 # AHHHHH AH HA HA HA HA HA!!
 Shoot a Machine Gun for a couple of seconds
 > _get some! GET SOOOOME!_
