@@ -10,35 +10,35 @@ Machine Gun
 -
 * 4.5 ranged damage.
 * firing 1 bullet per 3 ticks.
-* Has medium recoil : 15°.
+* Has low recoil : 9°.
 > _"The ultimate weapon for horde control!"_
 
 Auto-Gun
 -
 * 5.5 ranged damage.
 * firing 1 bullet per 4 ticks.
-* Has medium recoil : 10°.
+* Has medium recoil : 12°.
 > _"Great choice for urban warfare!"_
 
 Rifle
 -
 * 10 ranged damage.
 * firing 1 bullet per 20 ticks.
-* Has high recoil : 30°.
+* Has high recoil : 22°.
 > _"Excellent for sniping!"_
 
 Shotgun
 -
-* 3.75 ranged damage for each piece of shrapnel.
+* 4 ranged damage for each piece of shrapnel.
 * firing 5 pieces of shrapnel per 20 ticks.
-* Has high recoil : 33°.
+* Has high recoil : 25°.
 > _"Perfect group or close range killer!"_
 
 Revolver
 -
 * 8 ranged damage.
 * firing 1 bullet per click.
-* Has medium recoil : 20°.
+* Has medium recoil : 15°.
 > _"YEHAAA!"_
 
 
